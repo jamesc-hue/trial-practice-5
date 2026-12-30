@@ -1,0 +1,19 @@
+{
+ "at": "2026-12-30T07:36:33Z",
+ "attempt": 2,
+ "job_results": {
+  "admit": "failure",
+  "build": "skipped",
+  "check": "skipped",
+  "keep": "skipped",
+  "preflight": "success",
+  "review": "skipped"
+ },
+ "notice_body": "NOT STARTED. A control refused the run before any work began. Nothing was counted and nothing was accepted.\n\nWork A-01. Attempt 2 was asked for. The limit is 2 attempts.\n\nReason:\n- ATTEMPT_NOT_NEXT: that attempt number is not the next unused one\n\nCOST. This run: nothing. No paid AI was called.\nRunning total for the whole trial: OpenAI $0.0018, Anthropic $0.0280.",
+ "notice_title": "[trial] run 52704330152 | A-01 attempt 2: NOT_STARTED",
+ "reason": "ATTEMPT_NOT_NEXT",
+ "run_id": "52704330152",
+ "source": "fixture-correct",
+ "started_by": "rehearsal",
+ "work": "A-01"
+}
